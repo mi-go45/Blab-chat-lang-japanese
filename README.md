@@ -5,11 +5,11 @@ Blab！はrocket chat風？の激古のチャット（しかも無料版、有�
 >[!WARNING]
 >UTF-8なので、shift-jisの転送方法では文字化けします。
 
-/あなたのBlabフォルダ名/lang/ に**lang_japanese.utf8**を追加して、すでにあるはずのファイル***languages.phpの、$lang_list[]の下に
+/あなたのBlabフォルダ名/lang/ に**lang_japanese.utf8**を追加して、すでにあるはずのファイル***languages.php***の、$lang_list[]の下に
 ~~~
 $lang_list[] = array('jp',    '日本語',           'lang_japanese.utf8');
 ~~~
-を追加するか、もともとある****languages.php***を削除して、新しいlanguages.phpを追加してください。（こっちのほうが確実）
+を追加するか、もともとある***languages.php***を削除して、新しい**languages.php**を追加してください。（こっちのほうが確実）
 # 設定の仕方
 このままでは日本語にならないので、Blab！のログイン画面の下の言語設定から、**JP**を選択します。これでいけるはずです。
 
